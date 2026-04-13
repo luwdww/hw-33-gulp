@@ -1,0 +1,15 @@
+$main-color: #3498db;
+
+body {
+  font-family: Arial;
+  background: $main-color;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  h1 {
+    color: white;
+    transition: all 0.3s;
+  }
+}
